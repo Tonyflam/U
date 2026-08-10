@@ -13,19 +13,19 @@
     "smoke": "tsx src/smokeCli.ts"
   },
   "dependencies": {
-    "@aws-sdk/client-kms": "^3.1056.0",
-    "@upstash/redis": "^1.34.3",
+    "@aws-sdk/client-kms": "^3.1105.0",
+    "@upstash/redis": "^1.38.2",
     "@whalepod/config": "0.0.0",
     "@whalepod/miniapp": "0.0.0",
     "@whalepod/schema": "0.0.0",
     "@whalepod/sdk": "0.0.0",
     "@whalepod/vault": "0.0.0",
     "@whalepod/ws-consumer": "0.0.0",
-    "drizzle-orm": "^0.33.0",
-    "fastify": "^5.0.0",
-    "grammy": "^1.30.0",
+    "drizzle-orm": "^0.45.2",
+    "fastify": "^5.11.2",
+    "grammy": "^1.45.1",
     "pino": "^9.5.0",
-    "viem": "^2.51.3",
+    "viem": "^2.55.11",
     "zod": "^3.23.8"
   }
 }
